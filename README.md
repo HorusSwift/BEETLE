@@ -19,7 +19,7 @@ However, this model requires a well-lit environment for accurate segmentation. I
 
 *And so on.*
 
-***You can and should fine-tune this model to support a wider range of dirt environments.***
+***However, fine-tuning is recommended for use in a wider range of environments.***
 
 The model was trained on **one class**, with the following YOLO class ID and name:
 
@@ -38,17 +38,3 @@ And:
 though you should fine-tune for a broader use
 
 These correspond to light-reddish unpaved roads.
-
-**Docker usage**
-
-After downloading the container from the Releases page, run the following commands:
-
-```bash
-xhost +local:docker
-
-docker run -it --rm \
-  --device=/dev/video0 \
-  -e DISPLAY=$DISPLAY \
-  -v /tmp/.X11-unix:/tmp/.X11-unix \
-  avian
-```
