@@ -26,7 +26,7 @@ The model was trained on **one class**, with the following YOLO class ID and nam
 - Class ID: `0`
 - Class name: `unpaved_road`
 
-The model requires the following types of pixel values:
+The model requires the following types of pixel values for high accuracy:
 
 <img width="666" height="232" alt="2026-12-13_17-19" src="https://github.com/user-attachments/assets/5aa9bcbb-9553-4a72-94fd-7545fb9ed737" />
 
@@ -35,6 +35,7 @@ And:
 
 <img width="356" height="222" alt="2026-12-13_17-17" src="https://github.com/user-attachments/assets/45ae5bf8-195d-41fa-ab9c-be6fa9b04597" />
 
+though you should fine-tune for a broader use
 
 These correspond to light-reddish unpaved roads.
 
