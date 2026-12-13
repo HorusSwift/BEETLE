@@ -28,11 +28,13 @@ The model was trained on **one class**, with the following YOLO class ID and nam
 
 The model requires the following types of pixel values:
 
-<img width="666" height="232" alt="pixel values" src="https://github.com/user-attachments/assets/8e2d6dfa-4d4c-4dc7-9fe9-63614d1fb813" />
+<img width="666" height="232" alt="2026-12-13_17-19" src="https://github.com/user-attachments/assets/5aa9bcbb-9553-4a72-94fd-7545fb9ed737" />
+
 
 And:
 
-<img width="356" height="222" alt="pixel values" src="https://github.com/user-attachments/assets/108864a6-5148-4ffb-a199-4f7b9d2f2fcd" />
+<img width="356" height="222" alt="2026-12-13_17-17" src="https://github.com/user-attachments/assets/45ae5bf8-195d-41fa-ab9c-be6fa9b04597" />
+
 
 These correspond to light-reddish unpaved roads.
 
