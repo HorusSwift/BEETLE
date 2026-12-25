@@ -1,4 +1,4 @@
-# BEETLE
+<img width="1122" height="628" alt="2026-12-25_20-30" src="https://github.com/user-attachments/assets/54035b3b-1837-45f3-a9da-c7733e839ed8" /># BEETLE
 
 <img width="1920" height="1158" alt="yolo" src="https://github.com/user-attachments/assets/3b60820a-0c87-4f06-b2d5-945ee67473ea" />
 
@@ -13,7 +13,8 @@ However, this model requires a well-lit environment for accurate segmentation. I
 
 **Here is an example:**
 
-<img width="1912" height="1158" alt="2026-12-13_17-15" src="https://github.com/user-attachments/assets/9077eb2d-e014-483a-9312-acf922d2095a" />
+<img width="1026" height="632" alt="2026-12-25_20-30_1" src="https://github.com/user-attachments/assets/0006c4dd-fdd3-4f44-9d4a-20004d9d9f1f" />
+
 
 <img width="1952" height="1184" alt="2026-12-13_17-07" src="https://github.com/user-attachments/assets/1abf59dc-36ea-49af-b7f7-e2866addd964" />
 
