@@ -1,6 +1,6 @@
-<img width="1122" height="628" alt="2026-12-25_20-30" src="https://github.com/user-attachments/assets/54035b3b-1837-45f3-a9da-c7733e839ed8" /># BEETLE
+ BEETLE
 
-<img width="1920" height="1158" alt="yolo" src="https://github.com/user-attachments/assets/3b60820a-0c87-4f06-b2d5-945ee67473ea" />
+<img width="1122" height="628" alt="2026-12-25_20-30" src="https://github.com/user-attachments/assets/54035b3b-1837-45f3-a9da-c7733e839ed8" />
 
 **A CNN architecture model designed for unpaved road segmentation tasks.**
 
